@@ -4,7 +4,6 @@ This document can be use to help you to install and configure Raspberry PI OS on
 
 This helper will show you how to:
 * [Install Raspberry PI OS (ex Raspbian)](https://github.com/gloug/rpios-config-helper/wiki/Install-Raspberry-PI-OS-(ex-Raspbian)) (tested on RPI4 4Gb)
-* install Kodi and how to autostart on Kodi
-* configure Kodi (usefull Add-ons, etc...)
+* [Kodi on Raspberry PI OS](https://github.com/gloug/rpios-config-helper/wiki/KODI-on-RPI-OS)
 * install Moonlight (for game or PC streaming on RPI with Nvidia)
 * install Netflix

@@ -8,3 +8,4 @@ This has been tested on a RPI4 4Gb.
 * [Kodi on Raspberry PI OS](https://github.com/gloug/rpios-config-helper/wiki/KODI-on-RPI-OS)
 * [Moonlight on Raspberry PI OS](https://github.com/gloug/rpios-config-helper/wiki/Moonlight-on-Raspberry-PI-OS) (for game or PC streaming on RPI with Nvidia)
 * [Netflix on Rapsberry PI OS with Kodi](https://github.com/gloug/rpios-config-helper/wiki/Netflix-on-Raspberry-PI-OS-with-Kodi)
+* [Spotify on Kodi](https://github.com/gloug/rpios-config-helper/wiki/Spotify-on-Kodi)

@@ -34,5 +34,5 @@ You could also consider using Crontab to run a script.
 ## Useful add-ons
 * ``opensubtitles.org`` (you will need to create a account)
 * ``Universal Movie Scrapper`` (Movie information provider)
-* ``osmc skin`` (lightweith and simple skin for kodi): https://github.com/osmc/skin.osmc/releases
+* ``osmc skin`` (lightweight, minimalist and clean skin for Kodi, with backup feature): https://github.com/osmc/skin.osmc/releases
 * ``keymaps`` (to edit keymap of your controller)

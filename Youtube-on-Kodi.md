@@ -11,6 +11,8 @@ https://kodi.wiki/view/Add-on:YouTube
 https://github.com/anxdpanic/plugin.video.youtube/wiki/Personal-API-Keys
 
 ## get API key, Client ID, and Client secret
+If you followed up the tutorial above to initialize your API keys on your developer account, they should be available here:
+![](https://raw.githubusercontent.com/wiki/gloug/rpios-config-helper/images/google_api_keys.png)
 
 fill up Youtube addon configuration:
 ```

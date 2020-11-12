@@ -10,3 +10,4 @@ This has been tested on a RPI4 4Gb.
 * [Netflix on Rapsberry PI OS with Kodi](https://github.com/gloug/rpios-config-helper/wiki/Netflix-on-Raspberry-PI-OS-with-Kodi)
 * [Spotify on Kodi](https://github.com/gloug/rpios-config-helper/wiki/Spotify-on-Kodi)
 * [NordVpn on Raspberry PI OS with Kodi](https://github.com/gloug/rpios-config-helper/wiki/NordVpn-on-Raspberry-PI-OS-with-Kodi)
+* [Youtube on Kodi](https://github.com/gloug/rpios-config-helper/wiki/Youtube-on-Kodi)

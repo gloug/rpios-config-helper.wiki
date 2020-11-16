@@ -46,6 +46,14 @@ RestartSec = 5
 WantedBy = multi-user.target
 ```
 
+NOTE: 
+
+`Restart=` configures whether the service shall be restarted when the service process exits, is killed, or a timeout is reached. Takes one of the following values: `no`, `on-success`, `on-failure`, `on-abnormal`, `on-watchdog`, `on-abort` or `always`. If set to no (the default).
+
+`RestartSec=` configures the time to sleep before restarting a service (as configured with Restart=). Takes a unit-less value in seconds.
+
+These two options have to be under the [Service] tag in a service file.
+
 Then enable the service:
 ```
 sudo systemctl enable kodi.service

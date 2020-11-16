@@ -18,6 +18,50 @@ sudo apt-get install kodi
 ## Autostart on Kodi
 You might want Raspberry Pi OS to automatically launch Kodi at startup.
 
+### Option 1 (without desktop)
+If you want to auto-start Kodi automatically at boot, go to rc-gui on Raspbian desktop or raspi-config on a virtual terminal, and choose the option to boot to CLI/console.
+Then copy/paste the following to a virtual terminal to create a systemd service for auto start:
+
+Create file:
+```
+sudo vim /lib/systemd/system/kodi.service
+```
+
+Add content:
+```
+[Unit]
+Description = Kodi Media Center
+After = remote-fs.target network-online.target
+Wants = network-online.target
+
+[Service]
+User = pi
+Group = pi
+Type = simple
+ExecStart = /usr/bin/kodi-standalone
+Restart = on-abort
+RestartSec = 5
+
+[Install]
+WantedBy = multi-user.target
+```
+
+Then enable the service:
+```
+sudo systemctl enable kodi.service
+```
+Then reboot. If you want to auto start Kodi at boot with a different user change the “User” and “Group” fields above accordingly.
+In this case If you are unable to mount/access disks and also have the options to reboot and shutdown missing, check this:
+https://www.raspberrypi.org/forums/view … 0#p1240007
+
+### Option 2 (with desktop)
+If you want autostart Kodi at boot but also keep the Desktop Environment on the background, just edit the file (with sudo) ***/etc/xdg/lxsession/LXDE-pi/autostart** and add a line, preferably at the beginning of the file with:
+```
+@kodi
+```
+
+### Option 3 (Crontab)
+This option is a bit more resource intensive because the DE is loaded on the background.
 There are several ways, the simplest is to use ``crontab``:
 ```
 crontab -e

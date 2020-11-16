@@ -55,7 +55,7 @@ In this case If you are unable to mount/access disks and also have the options t
 https://www.raspberrypi.org/forums/view … 0#p1240007
 
 ### Option 2 (with desktop)
-If you want autostart Kodi at boot but also keep the Desktop Environment on the background, just edit the file (with sudo) ***/etc/xdg/lxsession/LXDE-pi/autostart** and add a line, preferably at the beginning of the file with:
+If you want autostart Kodi at boot but also keep the Desktop Environment on the background, just edit the file (with sudo) **/etc/xdg/lxsession/LXDE-pi/autostart** and add a line, preferably at the beginning of the file with:
 ```
 @kodi
 ```

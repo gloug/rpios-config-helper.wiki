@@ -97,3 +97,6 @@ You could also consider using Crontab to run a script.
 * ``Universal Movie Scrapper`` (Movie information provider)
 * ``osmc skin`` (lightweight, minimalist and clean skin for Kodi, with backup feature): https://github.com/osmc/skin.osmc/releases
 * ``keymaps`` (to edit keymap of your controller)
+
+## Tips
+* Kodi crashes at exit: https://www.drivereasy.com/knowledge/kodi-keeps-crashing-fixed/

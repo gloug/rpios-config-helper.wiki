@@ -57,3 +57,33 @@ and change the `pi` entry (or whichever usernames have superuser rights) to:
 pi ALL=(ALL) PASSWD: ALL
 ```
 Then save the file: it will be checked for any syntax errors. If no errors were detected, the file will be saved and you will be returned to the shell prompt. If errors were detected, you will be asked 'what now?' Press the 'enter' key on your keyboard: this will bring up a list of options. You will probably want to use 'e' for '(e)dit sudoers file again,' so you can edit the file and fix the problem. **Note that choosing option 'Q' will save the file with any syntax errors still in place, which makes it impossible for any user to use the sudo command.**
+
+## Update your RPI
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get upgrade
+```
+
+If needed:
+```
+sudo rpi-update
+```
+The last command is only important for those who have not updated their packages for a very long time. Alternatively, you can also use sudo raspi-config to perform a system update. Updating may take a little while, depending on when the last time you updated.
+
+Afterwards, we restart.
+
+```
+sudo reboot
+```
+
+## Setting up Raspberry Pi 4 Bluetooth
+In order to use the integrated Bluetooth adapter of the Raspberry Pi 4, a few tools must be installed. So open the console again and enter the following:
+```
+sudo apt-get install pi-bluetooth
+sudo apt-get install bluetooth bluez blueman
+```
+
+The second line installs packages to control the Bluetooth module via the graphical interface. At the top left should also be a Bluetooth symbol visible after a reboot (sudo reboot).
+
+Now you can connect the Pi with other devices (such as Bluetooth mouse, smartphones, etc.) and transfer files if necessary.

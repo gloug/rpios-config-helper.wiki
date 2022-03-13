@@ -77,7 +77,39 @@ or
 @kodi-standalone
 ```
 
-### Option 3 (Crontab)
+### Option 3 (.config/autostart/kodi.desktop)
+
+Create or edit file:
+```
+vim .config/autostart/kodi.desktop
+```
+
+```
+[Desktop Entry]
+Version=1.0
+Name=Kodi
+GenericName=Media Center
+Comment=Manage and view your media
+Exec=kodi
+Icon=kodi
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;Player;TV;
+
+Actions=Fullscreen;Standalone;
+
+[Desktop Action Fullscreen]
+Name=Open in fullscreen
+Exec=kodi -fs
+
+[Desktop Action Standalone]
+Name=Open in standalone mode
+Exec=kodi --standalone
+```
+
+It launches Kodi on startup, and you can exit Kodi to work on the desktop (no kodi auto-restart).
+
+### Option 4 (Crontab)
 This option is a bit more resource intensive because the DE is loaded on the background.
 There are several ways, the simplest is to use ``crontab``:
 ```

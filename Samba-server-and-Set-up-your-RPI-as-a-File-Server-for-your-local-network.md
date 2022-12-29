@@ -13,7 +13,7 @@ sudo apt-get install samba samba-common-bin
 
 We’re going to create a dedicated shared directory on our Pi’s micro SD hard disk. You can put it anywhere, but ours will be at the top level of the root file system.
 ```
-sudo mkdir -m 1777 /share
+sudo mkdir -m 1777 /home/pi/Share
 ```
 This command sets the sticky bit (1) to help prevent the directory from being accidentally deleted and gives everyone read/write/execute (777) permissions on it.
 
@@ -25,9 +25,9 @@ sudo vim /etc/samba/smb.conf
 ```
 In our example, you’ll need to add the following entry:
 ```
-[share]
+[Share]
 Comment = Pi shared folder
-Path = /share
+Path = /home/pi/Share
 Browseable = yes
 Writeable = Yes
 only guest = no

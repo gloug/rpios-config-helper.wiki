@@ -25,7 +25,8 @@ Shutdown Kodi
 
 Manually edit **/home/pi/.kodi/userdata/addon_data/plugin.video.youtube/api_keys.json**
 
-_Note:_ With this method you'll need to remove .apps.googleusercontent.com from your Client ID
+!!! warning "With this method you'll need to remove .apps.googleusercontent.com from your Client ID"
+
 ```
 {
     "keys": {

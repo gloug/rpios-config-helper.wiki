@@ -58,7 +58,12 @@ pi ALL=(ALL) PASSWD: ALL
 ```
 Then save the file: it will be checked for any syntax errors. If no errors were detected, the file will be saved and you will be returned to the shell prompt. If errors were detected, you will be asked 'what now?' Press the 'enter' key on your keyboard: this will bring up a list of options. You will probably want to use 'e' for '(e)dit sudoers file again,' so you can edit the file and fix the problem. **Note that choosing option 'Q' will save the file with any syntax errors still in place, which makes it impossible for any user to use the sudo command.**
 
-## Update your RPI
+# Configuring
+
+## GPU memory
+For H264 encoding/decoding (so for Kodi usage). Better setup gpu_mem to 512 (maximum).
+
+# Update your RPI
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade

@@ -48,9 +48,13 @@ sudo smbpasswd -a pi
 ```
 Then set a password as prompted. Finally, let’s restart Samba:
 ```
+sudo systemctl restart smbd
+```
+or
+```
 sudo /etc/init.d/samba restart
 ```
-or sometimes:
+or
 ```
 sudo /etc/init.d/samba-ad-dc restart
 ```

@@ -94,7 +94,7 @@ The second line installs packages to control the Bluetooth module via the graphi
 Now you can connect the Pi with other devices (such as Bluetooth mouse, smartphones, etc.) and transfer files if necessary.
 
 # Issues
-## Kodi keep buffering when readin from local
+## Kodi keep buffering when reading from local
 Create file `/home/pi/.kodi/userdata/advancedsettings.xml` and add:
 ```
 <advancedsettings>

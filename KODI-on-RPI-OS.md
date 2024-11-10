@@ -133,3 +133,19 @@ You could also consider using Crontab to run a script.
 
 ## Tips
 * Kodi crashes at exit: https://www.drivereasy.com/knowledge/kodi-keeps-crashing-fixed/
+
+# Issues
+## Kodi keep buffering when reading from local
+Create file `/home/pi/.kodi/userdata/advancedsettings.xml` and add:
+```
+<advancedsettings>
+  <cache>
+    <buffermode>1</buffermode>
+    <memorysize>157286400</memorysize>
+    <readfactor>1.5</readfactor>
+  </cache>
+</advancedsettings>
+```
+This tells Kodi to buffer content from all sources and filesystems, tells it to use ~150MB of memory for the cache (which requires a total of ~450MB of free RAM at any given time to work correctly), and sets its read rate for 1.5 times the playback rate (so if your media is ~10Mbps, it reads ahead 15Mbps, so your cache is always more full than you strictly require at any given time).
+
+Also it requires you to add local samba drive using NFS (and not SMB).

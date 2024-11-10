@@ -18,7 +18,39 @@ sudo apt-get install kodi
 ## Autostart on Kodi
 You might want Raspberry Pi OS to automatically launch Kodi at startup.
 
-### Option 1 (without desktop)
+### Option 1 (.config/autostart/kodi.desktop) RECOMMENDED
+
+Create or edit file:
+```
+vim .config/autostart/kodi.desktop
+```
+
+```
+[Desktop Entry]
+Version=1.0
+Name=Kodi
+GenericName=Media Center
+Comment=Manage and view your media
+Exec=kodi
+Icon=kodi
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;Player;TV;
+
+Actions=Fullscreen;Standalone;
+
+[Desktop Action Fullscreen]
+Name=Open in fullscreen
+Exec=kodi -fs
+
+[Desktop Action Standalone]
+Name=Open in standalone mode
+Exec=kodi --standalone
+```
+
+It launches Kodi on startup, and you can exit Kodi to work on the desktop (no kodi auto-restart).
+
+### Option 2 (without desktop)
 If you want to auto-start Kodi automatically at boot, go to rc-gui on Raspbian desktop or raspi-config on a virtual terminal, and choose the option to boot to CLI/console.
 Then copy/paste the following to a virtual terminal to create a systemd service for auto start:
 
@@ -62,7 +94,7 @@ Then reboot. If you want to auto start Kodi at boot with a different user change
 In this case If you are unable to mount/access disks and also have the options to reboot and shutdown missing, check this:
 https://www.raspberrypi.org/forums/view … 0#p1240007
 
-### Option 2 (with desktop)
+### Option 3 (with desktop)
 If you want autostart Kodi at boot but also keep the Desktop Environment on the background, just edit the file (with sudo):
 ```
 sudo vim /etc/xdg/lxsession/LXDE-pi/autostart
@@ -76,38 +108,6 @@ or
 ```
 @kodi-standalone
 ```
-
-### Option 3 (.config/autostart/kodi.desktop)
-
-Create or edit file:
-```
-vim .config/autostart/kodi.desktop
-```
-
-```
-[Desktop Entry]
-Version=1.0
-Name=Kodi
-GenericName=Media Center
-Comment=Manage and view your media
-Exec=kodi
-Icon=kodi
-Terminal=false
-Type=Application
-Categories=AudioVideo;Video;Player;TV;
-
-Actions=Fullscreen;Standalone;
-
-[Desktop Action Fullscreen]
-Name=Open in fullscreen
-Exec=kodi -fs
-
-[Desktop Action Standalone]
-Name=Open in standalone mode
-Exec=kodi --standalone
-```
-
-It launches Kodi on startup, and you can exit Kodi to work on the desktop (no kodi auto-restart).
 
 ### Option 4 (Crontab)
 This option is a bit more resource intensive because the DE is loaded on the background.

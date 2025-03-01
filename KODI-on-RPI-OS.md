@@ -122,6 +122,18 @@ In the new Crontab, enter the following text.
 ```
 You could also consider using Crontab to run a script.
 
+# BOOT config /boot/firmware/config.txt
+It is possible to do some hardware config at boot.
+
+You can edit `/boot/firmware/config.txt`:
+
+```
+sudo mousepad /boot/firmware/config.txt
+```
+
+## Disbale HDMI CEC completely
+add `hdmi_ignore_cec_init=1`
+
 # Configure KODI
 
 ## Useful add-ons
